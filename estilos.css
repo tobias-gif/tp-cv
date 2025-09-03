@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+header {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.contacto, .perfil, .experiencia, .habilidades {
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.contacto p {
+    margin: 5px 0;
+}
+
+.perfil p {
+    margin-top: 10px;
+}
+
+.experiencia-item {
+    margin-bottom: 15px;
+}
+
+.experiencia-item h4 {
+    margin-bottom: 5px;
+    color: #0077cc;
+}
+
+.habilidades p {
+    margin: 5px 0;
+}
+
+.separador {
+    border: 0;
+    height: 3px;
+    background-color: #777cad;
+    margin: 10px 0 10px 0;
+
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
